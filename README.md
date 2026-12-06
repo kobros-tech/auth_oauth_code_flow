@@ -1,2 +1,3 @@
-# auth_oauth_code_flow
-GitHub Authentication OAuth2 Code Flow for Odoo
+# odoo_security_visualizer
+
+Visualize and analyze Odoo access rights, security groups, record rules, and effective user permissions.
