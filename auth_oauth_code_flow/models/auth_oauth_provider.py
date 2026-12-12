@@ -21,8 +21,7 @@ class AuthOauthProvider(models.Model):
     )
     code_flow_token_endpoint = fields.Char(
         string="Code Flow Token URL",
-        help="Endpoint where the authorization code is exchanged for an "
-        "access token.",
+        help="Endpoint where the authorization code is exchanged for an access token.",
     )
     code_flow_client_secret = fields.Char(
         help="Client secret of the OAuth application at the provider.",
